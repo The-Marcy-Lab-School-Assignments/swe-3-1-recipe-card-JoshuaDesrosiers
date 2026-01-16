@@ -7,13 +7,15 @@ Answer the following questions in your own words. Each response should be 2-4 se
 What is the difference between the `<head>` and `<body>` sections of an HTML document? What kind of content goes in each?
 
 **Your Answer:**
-
+head is like for set up and information and most of the stuff we put there doesn't show up as content but as information and settings in the background. The body is where the actual content we want to show our users gets put.
 
 ## Question 2: Semantic HTML
 
 Why should we use semantic elements like `<header>`, `<main>`, and `<footer>` instead of using `<div>` tags for everything?
 
 **Your Answer:**
+
+Don't really do this when I code, but it definitely makes it more readable by you, but also your browser, nav sections get loaded first and when sites get read or indexed it's easier for search engines to understand the content of your site, and know when to show up for certain queries.
 
 
 ## Question 3: CSS Selectors
@@ -36,6 +38,15 @@ Write THREE different CSS rules:
 **Your Answer:**
 
 ```css
+li{
+  background-color:yellow;
+}
+.vegetable{
+  color:green;
+}
+#favorite{
+  font-weight:600;
+}
 
 ```
 
@@ -44,19 +55,30 @@ Write THREE different CSS rules:
 
 In your own words, explain the four parts of the CSS box model (content, padding, border, margin). What is the purpose of each part?
 
-**Your Answer:**
+Content is whats actually in the tag, padding is like space around the content box, border hugs our padding section, and margin is external space.
+
+Border can be for styling and focus.
+
+Padding can be for creating a breathable non-cluttered UX.
+
+^ Margin can be for the same, however it does this more through division rather than element bloating.
 
 
 ## Question 5: Box-Sizing
 
 What problem does `box-sizing: border-box` solve? Why do we include it in a CSS reset at the top of our CSS files?
 
-**Your Answer:**
+I actually don't know this one, like I never have to do this -ever.
 
 
 ## Question 6: Display Property
 
 What is the difference between `display: block`, `display: inline`, and `display: inline-block`? Give an example of when you might use `inline-block`.
 
-**Your Answer:**
+They arent flexbox but I guess they are cool
 
+block: default vertical main axis stacks elements sizing controls are available.
+
+inline: only take up space you need to take up, items organize horizontally and trailing no control over sizing.
+
+inline block: same as above but with more sizing flexibility, still not flexbox though.
