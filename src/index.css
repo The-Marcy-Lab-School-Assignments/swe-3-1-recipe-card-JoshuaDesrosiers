@@ -1,15 +1,23 @@
 /* CSS Reset */
 @import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
-.bbh-h1,.bbh-h2{
+
+.bbh-h1,
+.bbh-h2 {
   font-family: "BBH Bogle", sans-serif;
   font-weight: 400;
-  font-size:5rem;
+  font-size: 5rem;
   font-style: normal;
   line-height: 1;
 }
-.bbh-h2{
-  font-size:4rem;
+.bbh-h1{
+
+  padding: 1rem
 }
+
+.bbh-h2 {
+  font-size: 4rem;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -17,8 +25,9 @@
   font-family: Arial, Helvetica, sans-serif;
   text-decoration: none;
 }
+
 /* Add your CSS below */
-body{
+body {
   width: 100vw;
   padding: 1rem 0rem;
   display: flex;
@@ -26,89 +35,105 @@ body{
   align-items: center;
   gap: 1rem;
 }
-.active{
+
+.active {
   background-color: white;
   color: black;
   outline: black solid 2px;
 }
-nav div a{
+
+nav div a {
   /* i never use rem for ANYTHING so this is cool ig */
   display: block;
-  padding:1rem 2rem;
+  padding: 1rem 2rem;
   background: #000;
   color: white;
   transform: scale(100%);
   transition-duration: 200ms;
   border-radius: 999999px;
 }
-nav div a:hover{
+
+nav div a:hover {
   transform: scale(107%);
 }
-nav{
+
+nav {
   position: sticky;
   top: 1rem;
   background-color: rgba(179, 179, 179, 0.324);
-  padding:.5rem .5rem;
+  padding: .5rem .5rem;
   border-radius: 99999px;
   display: flex;
   width: fit-content;
   gap: 1rem;
-  border:rgba(140, 140, 140, 0.489) solid 2px;
+  border: rgba(140, 140, 140, 0.489) solid 2px;
 }
-.nav{
+
+.nav {
   /* position: ; */
 }
 
-.index-banner-section{
+.index-banner-section {
   min-height: 105dvh;
   background: #000;
   width: 100%;
   border: solid black 5rem;
-  border-left:0px;
+  border-left: 0px;
   display: flex;
   flex-direction: column;
-  border-right:0px;
+  border-right: 0px;
 }
-.index-banner-container,.ingredients-banner-container{
+
+.index-banner-container,
+.ingredients-banner-container {
   height: 100%;
   flex-grow: 1;
   display: flex;
   align-items: center;
   justify-content: center;
 }
-.ingredients-banner-container{
+
+.ingredients-banner-container {
   align-items: flex-start;
   justify-content: flex-start;
 }
-.index-banner-container *, .ingredients-banner-container *{
-  color:white;
+
+.index-banner-container *,
+.ingredients-banner-container * {
+  color: white;
   min-width: 300px;
-  
+
 }
-.banner-typog,.ingredients-banner-typog{
-  
+
+.banner-typog,
+.ingredients-banner-typog {
+
   display: flex;
   justify-content: center;
   flex-direction: column;
   text-align: center;
-  gap:1rem;
-flex-shrink: 1;
-background: #000;
-width: fit-content;
-height: fit-content;
-padding: 4rem 4rem;
+  gap: 1rem;
+  flex-shrink: 1;
+  background: #000;
+  width: fit-content;
+  height: fit-content;
+  padding: 4rem 4rem;
 }
-.ingredients-banner-typog{
+
+.ingredients-banner-typog {
   height: 92%;
   margin: 0rem 0.5rem;
   align-self: center;
   justify-content: flex-start;
 }
-p{
+
+p {
   font-size: larger;
   font-weight: 200;
 }
-.a-button-darkk,.a-button-lite{
+
+.a-button-darkk,
+.a-button-lite {
   font-family: "BBH Bogle", sans-serif;
   font-weight: 400;
   font-style: normal;
@@ -117,59 +142,69 @@ p{
   transition-duration: 200ms;
   padding: .5rem 1rem;
 }
-.a-button-lite{
-font-size: 2rem;
-background-color: white;
-color:black;
+
+.a-button-lite {
+  font-size: 2rem;
+  background-color: white;
+  color: black;
 
 }
-.a-button-darkk{
-font-size: 2rem;
-background-color: black;
-color:white;
+
+.a-button-darkk {
+  font-size: 2rem;
+  background-color: black;
+  color: white;
 }
-.a-button-lite:hover{
+
+.a-button-lite:hover {
   background-color: black;
   outline: white 2px solid;
   color: white;
 }
-.banner-img,.banner-img-ingredients,.banner-img-instructions{
+
+.banner-img,
+.banner-img-ingredients,
+.banner-img-instructions {
   height: 100%;
   width: 100%;
   background-image: url('https://bakingmehungry.com/wp-content/uploads/2023/06/3-ingredient-banana-cookies-1.jpg');
   background-position: center;
   background-size: cover;
 }
-.banner-img-ingredients{
+
+.banner-img-ingredients {
   background-image: url('https://images.pexels.com/photos/30926469/pexels-photo-30926469/free-photo-of-rustic-baking-ingredients-on-a-kitchen-table.jpeg');
 }
-.banner-img-instructions{
+
+.banner-img-instructions {
   background-image: url('https://static.vecteezy.com/system/resources/thumbnails/075/431/537/small/oven-door-opens-to-reveal-tray-of-cookies-baking-with-golden-light-in-the-kitchen-during-the-afternoon-photo.jpeg');
 }
 
-.gentle-padding{
-padding:1rem
-}
-Footer{
+
+Footer {
   display: flex;
   flex-direction: column;
   gap: .5rem;
 }
-Footer p{
+
+Footer p {
   transition-duration: 400ms;
   border-width: 5px;
 }
-Footer *:hover{
+
+Footer *:hover {
   transform: rotate(360deg);
 }
-ul{
+
+ul {
   flex-grow: 1;
   display: flex;
   flex-direction: column;
   border-radius: 20px;
   overflow: hidden;
 }
-.ingredients-banner-typog ul li{
+
+.ingredients-banner-typog ul li {
   text-align: left;
   display: block;
   border: black 2px solid;
@@ -178,9 +213,18 @@ ul{
   outline: solid black 4px;
   padding: 1rem
 }
+
 ol li {
   max-width: 400px;
   padding: 1rem;
   font-size: larger;
   text-align: left;
+}
+
+header {
+  position: sticky;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  top: -100px;
 }

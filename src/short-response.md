@@ -68,7 +68,7 @@ Padding can be for creating a breathable non-cluttered UX.
 
 What problem does `box-sizing: border-box` solve? Why do we include it in a CSS reset at the top of our CSS files?
 
-I actually don't know this one, like I never have to do this -ever.
+This ensures our containers use border-box for sizing this is important as it prevents weird overlap and overflow of our elements and keeps things blocked off and sized properly in a way via our border.
 
 
 ## Question 6: Display Property
