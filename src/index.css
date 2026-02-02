@@ -42,7 +42,7 @@ body {
   outline: black solid 2px;
 }
 
-nav div a {
+nav a {
   /* i never use rem for ANYTHING so this is cool ig */
   display: block;
   padding: 1rem 2rem;
@@ -53,7 +53,7 @@ nav div a {
   border-radius: 999999px;
 }
 
-nav div a:hover {
+nav a:hover {
   transform: scale(107%);
 }
 
@@ -69,8 +69,12 @@ nav {
   border: rgba(140, 140, 140, 0.489) solid 2px;
 }
 
-.nav {
-  /* position: ; */
+nav ul{
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  overflow: visible;
 }
 
 .index-banner-section {
