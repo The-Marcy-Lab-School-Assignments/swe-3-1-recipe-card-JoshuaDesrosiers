@@ -1,16 +1,293 @@
 /* CSS Reset */
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
+
+.bbh-h1,
+.bbh-h2 {
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-size: 5rem;
+  font-style: normal;
+  line-height: 1;
+  color: #f8ecd9;
+  border-bottom: 3px solid currentColor;
+  padding-bottom: 0.75rem;
+  display: inline-block;
+}
+.bbh-h1{
+
+  padding: 1rem
+}
+
+.bbh-h2 {
+  font-size: 4rem;
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-}
-
-ul {
-  list-style: none;
-}
-
-img {
-  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: none;
 }
 
 /* Add your CSS below */
+body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 0rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: #171208;
+  color: #f8ecd9;
+}
+
+.active {
+  background-color: white;
+  color: black;
+  outline: black solid 2px;
+}
+
+nav a {
+  /* i never use rem for ANYTHING so this is cool ig */
+  display: block;
+  padding: 1rem 2rem;
+  background: #000;
+  color: white;
+  transform: scale(100%);
+  transition-duration: 200ms;
+  border-radius: 999999px;
+}
+
+nav a:hover {
+  transform: scale(107%);
+}
+
+nav {
+  position: sticky;
+  top: 1rem;
+  background-color: rgba(179, 179, 179, 0.324);
+  padding: .5rem .5rem;
+  border-radius: 99999px;
+  display: flex;
+  width: fit-content;
+  border: rgba(140, 140, 140, 0.489) solid 2px;
+}
+
+nav ul{
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  overflow: visible;
+}
+
+nav ul li {
+  margin-right: 1rem;
+}
+
+nav ul li:last-child {
+  margin-right: 0;
+}
+
+header {
+  position: sticky;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  top: -100px;
+  margin-bottom: 1rem;
+}
+
+main {
+  margin-bottom: 1rem;
+}
+
+.index-banner-section {
+  position: relative;
+  min-height: 105dvh;
+  background: #000;
+  width: 100%;
+  border: solid black 5rem;
+  border-left: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 0px;
+  overflow: hidden;
+}
+
+/* Recipe photo (shared figure + img + figcaption) */
+figure {
+  max-width: 100%;
+}
+
+.recipe-figure {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.recipe-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border: 8px solid #f8ecd9;
+}
+
+#photo-caption {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  font-style: italic;
+  font-size: 1rem;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.55);
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  z-index: 1;
+}
+
+.banner-typog {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  flex-shrink: 1;
+  background: #000;
+  color: white;
+  width: fit-content;
+  height: fit-content;
+  padding: 4rem 4rem;
+  margin-bottom: 1rem;
+  border-radius: 20px;
+}
+
+/* Sections (Ingredients & Instructions pages) get a distinct background
+   and left-aligned text, per the assignment checklist */
+section.banner-typog {
+  align-items: flex-start;
+  text-align: left;
+  background-color: #fff4e0;
+  color: #2b1b0e;
+  max-width: 90%;
+}
+
+section.banner-typog .bbh-h2 {
+  color: #2b1b0e;
+}
+
+.description {
+  border-left: 4px solid #f8ecd9;
+  padding-left: 1rem;
+  text-align: left;
+}
+
+p {
+  font-size: larger;
+  font-weight: 200;
+}
+
+.a-button-darkk,
+.a-button-lite {
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  width: fit-content;
+  align-self: center;
+  transition-duration: 200ms;
+  padding: .5rem 1rem;
+  border-radius: 999px;
+}
+
+.a-button-lite {
+  font-size: 2rem;
+  background-color: white;
+  color: black;
+
+}
+
+.a-button-darkk {
+  font-size: 2rem;
+  background-color: black;
+  color: white;
+}
+
+.a-button-lite:hover {
+  background-color: black;
+  outline: white 2px solid;
+  color: white;
+}
+
+.banner-img,
+.banner-img-ingredients,
+.banner-img-instructions {
+  height: 100%;
+  width: 100%;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  border-top: 3px solid #f8ecd9;
+  padding-top: 1rem;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+footer p {
+  transition-duration: 400ms;
+  border-width: 5px;
+}
+
+footer *:hover {
+  transform: rotate(360deg);
+}
+
+ul,
+ol {
+  list-style: none;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.ingredient-item {
+  text-align: left;
+  display: block;
+  border: black 2px solid;
+  background-color: white;
+  color: black;
+  outline: solid black 4px;
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 10px;
+}
+
+.ingredient-item:last-child {
+  margin-bottom: 0;
+}
+
+.instruction-item {
+  max-width: 400px;
+  padding: 1rem;
+  font-size: larger;
+  text-align: left;
+  margin-bottom: 0.5rem;
+  border-radius: 10px;
+  background-color: white;
+  color: black;
+  border: black 2px solid;
+}
+
+.instruction-item:last-child {
+  margin-bottom: 0;
+}
