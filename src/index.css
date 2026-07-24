@@ -8,6 +8,10 @@
   font-size: 5rem;
   font-style: normal;
   line-height: 1;
+  color: #f8ecd9;
+  border-bottom: 3px solid currentColor;
+  padding-bottom: 0.75rem;
+  display: inline-block;
 }
 .bbh-h1{
 
@@ -28,12 +32,15 @@
 
 /* Add your CSS below */
 body {
-  width: 100vw;
+  max-width: 1200px;
+  margin: 0 auto;
   padding: 1rem 0rem;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1rem;
+  text-align: center;
+  background-color: #171208;
+  color: #f8ecd9;
 }
 
 .active {
@@ -65,7 +72,6 @@ nav {
   border-radius: 99999px;
   display: flex;
   width: fit-content;
-  gap: 1rem;
   border: rgba(140, 140, 140, 0.489) solid 2px;
 }
 
@@ -73,62 +79,113 @@ nav ul{
   list-style: none;
   display: flex;
   flex-direction: row;
-  gap: 1rem;
   overflow: visible;
 }
 
+nav ul li {
+  margin-right: 1rem;
+}
+
+nav ul li:last-child {
+  margin-right: 0;
+}
+
+header {
+  position: sticky;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  top: -100px;
+  margin-bottom: 1rem;
+}
+
+main {
+  margin-bottom: 1rem;
+}
+
 .index-banner-section {
+  position: relative;
   min-height: 105dvh;
   background: #000;
   width: 100%;
   border: solid black 5rem;
   border-left: 0px;
   display: flex;
-  flex-direction: column;
-  border-right: 0px;
-}
-
-.index-banner-container,
-.ingredients-banner-container {
-  height: 100%;
-  flex-grow: 1;
-  display: flex;
   align-items: center;
   justify-content: center;
+  border-right: 0px;
+  overflow: hidden;
 }
 
-.ingredients-banner-container {
-  align-items: flex-start;
-  justify-content: flex-start;
+/* Recipe photo (shared figure + img + figcaption) */
+figure {
+  max-width: 100%;
 }
 
-.index-banner-container *,
-.ingredients-banner-container * {
-  color: white;
-  min-width: 300px;
-
+.recipe-figure {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
 }
 
-.banner-typog,
-.ingredients-banner-typog {
+.recipe-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border: 8px solid #f8ecd9;
+}
 
+#photo-caption {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  font-style: italic;
+  font-size: 1rem;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.55);
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  z-index: 1;
+}
+
+.banner-typog {
+  position: relative;
+  z-index: 1;
   display: flex;
   justify-content: center;
   flex-direction: column;
+  align-items: center;
   text-align: center;
   gap: 1rem;
   flex-shrink: 1;
   background: #000;
+  color: white;
   width: fit-content;
   height: fit-content;
   padding: 4rem 4rem;
+  margin-bottom: 1rem;
+  border-radius: 20px;
 }
 
-.ingredients-banner-typog {
-  height: 92%;
-  margin: 0rem 0.5rem;
-  align-self: center;
-  justify-content: flex-start;
+/* Sections (Ingredients & Instructions pages) get a distinct background
+   and left-aligned text, per the assignment checklist */
+section.banner-typog {
+  align-items: flex-start;
+  text-align: left;
+  background-color: #fff4e0;
+  color: #2b1b0e;
+  max-width: 90%;
+}
+
+section.banner-typog .bbh-h2 {
+  color: #2b1b0e;
+}
+
+.description {
+  border-left: 4px solid #f8ecd9;
+  padding-left: 1rem;
+  text-align: left;
 }
 
 p {
@@ -145,6 +202,7 @@ p {
   align-self: center;
   transition-duration: 200ms;
   padding: .5rem 1rem;
+  border-radius: 999px;
 }
 
 .a-button-lite {
@@ -171,36 +229,30 @@ p {
 .banner-img-instructions {
   height: 100%;
   width: 100%;
-  background-image: url('https://bakingmehungry.com/wp-content/uploads/2023/06/3-ingredient-banana-cookies-1.jpg');
-  background-position: center;
-  background-size: cover;
 }
 
-.banner-img-ingredients {
-  background-image: url('https://images.pexels.com/photos/30926469/pexels-photo-30926469/free-photo-of-rustic-baking-ingredients-on-a-kitchen-table.jpeg');
-}
-
-.banner-img-instructions {
-  background-image: url('https://static.vecteezy.com/system/resources/thumbnails/075/431/537/small/oven-door-opens-to-reveal-tray-of-cookies-baking-with-golden-light-in-the-kitchen-during-the-afternoon-photo.jpeg');
-}
-
-
-Footer {
+footer {
   display: flex;
   flex-direction: column;
   gap: .5rem;
+  border-top: 3px solid #f8ecd9;
+  padding-top: 1rem;
+  margin-top: 1rem;
+  width: 100%;
 }
 
-Footer p {
+footer p {
   transition-duration: 400ms;
   border-width: 5px;
 }
 
-Footer *:hover {
+footer *:hover {
   transform: rotate(360deg);
 }
 
-ul {
+ul,
+ol {
+  list-style: none;
   flex-grow: 1;
   display: flex;
   flex-direction: column;
@@ -208,27 +260,34 @@ ul {
   overflow: hidden;
 }
 
-.ingredients-banner-typog ul li {
+.ingredient-item {
   text-align: left;
   display: block;
   border: black 2px solid;
   background-color: white;
   color: black;
   outline: solid black 4px;
-  padding: 1rem
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 10px;
 }
 
-ol li {
+.ingredient-item:last-child {
+  margin-bottom: 0;
+}
+
+.instruction-item {
   max-width: 400px;
   padding: 1rem;
   font-size: larger;
   text-align: left;
+  margin-bottom: 0.5rem;
+  border-radius: 10px;
+  background-color: white;
+  color: black;
+  border: black 2px solid;
 }
 
-header {
-  position: sticky;
-  display: flex;
-  align-items: center;
-  flex-direction: column;
-  top: -100px;
+.instruction-item:last-child {
+  margin-bottom: 0;
 }
